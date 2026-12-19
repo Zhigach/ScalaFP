@@ -1,15 +1,15 @@
 {
     "version": "1.4.0",
     "project": {
-        "name": "catseffecttutorial-build-build",
-        "directory": "/home/alexander/Projects/Scala/FPPlayground/CatsEffectTutorial/project/project",
-        "workspaceDir": "/home/alexander/Projects/Scala/FPPlayground/CatsEffectTutorial/project/project",
+        "name": "scalafp-build-build",
+        "directory": "/home/alexander/Projects/Scala/ScalaFP/project/project",
+        "workspaceDir": "/home/alexander/Projects/Scala/ScalaFP/project/project",
         "sources": [
-            "/home/alexander/Projects/Scala/FPPlayground/CatsEffectTutorial/project/project/src/main/scala",
-            "/home/alexander/Projects/Scala/FPPlayground/CatsEffectTutorial/project/project/src/main/scala-3",
-            "/home/alexander/Projects/Scala/FPPlayground/CatsEffectTutorial/project/project/src/main/java",
-            "/home/alexander/Projects/Scala/FPPlayground/CatsEffectTutorial/project/project/src/main/scala-sbt-2",
-            "/home/alexander/Projects/Scala/FPPlayground/CatsEffectTutorial/target/out/jvm/scala-3.9.0/catseffecttutorial-build-build/src_managed/main"
+            "/home/alexander/Projects/Scala/ScalaFP/project/project/src/main/scala",
+            "/home/alexander/Projects/Scala/ScalaFP/project/project/src/main/scala-3",
+            "/home/alexander/Projects/Scala/ScalaFP/project/project/src/main/java",
+            "/home/alexander/Projects/Scala/ScalaFP/project/project/src/main/scala-sbt-2",
+            "/home/alexander/Projects/Scala/ScalaFP/target/out/jvm/scala-3.9.0/scalafp-build-build/src_managed/main"
         ],
         "dependencies": [
             
@@ -96,11 +96,11 @@
             "/home/alexander/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-sbt/sbinary_3/0.6.0/sbinary_3-0.6.0.jar",
             "/home/alexander/.cache/coursier/v1/https/repo1.maven.org/maven2/com/typesafe/config/1.4.5/config-1.4.5.jar"
         ],
-        "out": "/home/alexander/Projects/Scala/FPPlayground/CatsEffectTutorial/project/project/.bloop/catseffecttutorial-build-build",
-        "classesDir": "/home/alexander/Projects/Scala/FPPlayground/CatsEffectTutorial/project/project/.bloop/catseffecttutorial-build-build/scala-3.9.0/sbt-2/classes",
+        "out": "/home/alexander/Projects/Scala/ScalaFP/project/project/.bloop/scalafp-build-build",
+        "classesDir": "/home/alexander/Projects/Scala/ScalaFP/project/project/.bloop/scalafp-build-build/scala-3.9.0/sbt-2/classes",
         "resources": [
-            "/home/alexander/Projects/Scala/FPPlayground/CatsEffectTutorial/project/project/src/main/resources",
-            "/home/alexander/Projects/Scala/FPPlayground/CatsEffectTutorial/target/out/jvm/scala-3.9.0/catseffecttutorial-build-build/resource_managed/main"
+            "/home/alexander/Projects/Scala/ScalaFP/project/project/src/main/resources",
+            "/home/alexander/Projects/Scala/ScalaFP/target/out/jvm/scala-3.9.0/scalafp-build-build/resource_managed/main"
         ],
         "scala": {
             "organization": "org.scala-lang",
@@ -215,22 +215,22 @@
         "platform": {
             "name": "jvm",
             "config": {
-                "home": "/home/alexander/.cache/coursier/arc/https/github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%252B2/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz/jdk-21.0.13.1+2",
+                "home": "/usr/lib/jvm/java-21-openjdk-amd64",
                 "options": [
-                    "-Duser.dir=/home/alexander/Projects/Scala/FPPlayground/CatsEffectTutorial/project/project"
+                    "-Duser.dir=/home/alexander/Projects/Scala/ScalaFP/project/project"
                 ]
             },
             "mainClass": [
                 
             ],
             "runtimeConfig": {
-                "home": "/home/alexander/.cache/coursier/arc/https/github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%252B2/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13.1_2.tar.gz/jdk-21.0.13.1+2",
+                "home": "/usr/lib/jvm/java-21-openjdk-amd64",
                 "options": [
-                    "-Duser.dir=/home/alexander/Projects/Scala/FPPlayground/CatsEffectTutorial/project/project"
+                    "-Duser.dir=/home/alexander/Projects/Scala/ScalaFP/project/project"
                 ]
             },
             "classpath": [
-                "/home/alexander/Projects/Scala/FPPlayground/CatsEffectTutorial/project/project/.bloop/catseffecttutorial-build-build/scala-3.9.0/sbt-2/classes",
+                "/home/alexander/Projects/Scala/ScalaFP/project/project/.bloop/scalafp-build-build/scala-3.9.0/sbt-2/classes",
                 "/home/alexander/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.9.0/scala3-library_3-3.9.0.jar",
                 "/home/alexander/.cache/coursier/v1/https/repo1.maven.org/maven2/ch/epfl/scala/sbt-bloop_sbt2_3/2.1.2/sbt-bloop_sbt2_3-2.1.2.jar",
                 "/home/alexander/.sbt/boot/scala-3.9.0/lib/scala-library.jar",
