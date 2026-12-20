@@ -9,8 +9,7 @@ object Main extends IOApp:
       _ <- IO.raiseWhen(args.size < 2)(new IllegalArgumentException("Need two filenames"))
       orig = new File(args(0))
       dest = new File(args(1))
-      copy = Copy.impl[IO]
-      count <- copy.copy[IO](orig, dest)
+      count <- Copy.impl[IO].copy(orig, dest)
       _ <- IO.println(s"$count bytes copied from ${orig.getPath} to ${dest.getPath}")
     } yield ExitCode.Success
   
